@@ -13,9 +13,9 @@
 
 <ul style="font-family: Lato, sans-serif; font-size: 16px; line-height: 1.7;">
   <li>🎓 CS @ <strong>Columbia University</strong></li>
-  <li>🛠️ <strong>Software Engineer at NiBL</strong> · Stack: <strong>Python, TypeScript, Next.js, React, Node/Express, PostgreSQL</strong> · AI: <strong>Anthropic API, LangChain/LangGraph, RAG, Claude Code</strong></li>
+  <li>🛠️ <strong>Software Engineer and Aspiring Forward Deployed Engineer</strong> · Stack: <strong>Python, TypeScript, Next.js, React, Node/Express, PostgreSQL</strong> · AI: <strong>Anthropic API, LangChain/LangGraph, RAG, Claude Code</strong></li>
   <li>🤖 Exploring <strong>AI/ML</strong> and predictive modeling; shipping projects that blend data, product, and UX</li>
-  <li>📱 Building NiBL — a food delivery startup in NYC that eliminates high fees for consumers while helping CPG brands reach customers at the moment of consumption through curated drink pairings and real-time consumer intelligence.</li>
+  <li>📱 Co-founded NiBL — a zero-fee food delivery startup in NYC that paired orders with curated CPG drink samples to help brands reach customers at the moment of consumption.</li>
   <li>📍 Based in <strong>NYC</strong> · open to <strong>remote & hybrid</strong> collaboration</li>
   <li>🔗 <strong>Personal Website:</strong>
     <a href="https://kylelwin.com/" target="_blank" rel="noopener noreferrer">kylelwin.com</a> ·
