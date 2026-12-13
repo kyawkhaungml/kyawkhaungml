@@ -17,10 +17,10 @@
   <li>🤖 Exploring <strong>AI/ML</strong> and predictive modeling; shipping projects that blend data, product, and UX</li>
   <li>📱 Building NiBL — a food delivery startup in NYC that eliminates high fees for consumers while helping CPG brands reach customers at the moment of consumption through curated drink pairings and real-time consumer intelligence.</li>
   <li>📍 Based in <strong>NYC</strong> · open to <strong>remote & hybrid</strong> collaboration</li>
-  <li>🔗 <strong>Personal Website:</strong> 
-    <a href="https://kylelwin.com/" target="_blank">Link</a> · 
-    <strong>Resume:</strong> 
-    <a href="https://drive.google.com/file/d/1WwHjhp3nY56p_R2oXXV1xISdArda5zA6/view?usp=sharing" target="_blank">View PDF</a> · 
+  <li>🔗 <strong>Personal Website:</strong>
+    <a href="https://kylelwin.com/" target="_blank" rel="noopener noreferrer">kylelwin.com</a> ·
+    <strong>Resume:</strong>
+    <a href="https://github.com/kyawkhaungml/kyawkhaungml/blob/main/Kyle_Lwin_Resume.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
   </li>
 </ul>
 <hr>
